@@ -1,0 +1,11 @@
+[project]
+name = "langsmith-teams-webhook"
+version = "0.1.0"
+description = "Forward LangSmith webhook events to Microsoft Teams"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "python-dotenv",
+]
