@@ -2,6 +2,9 @@
 
 Forwards LangSmith webhook events (alerts, run rules, or custom payloads) to a Microsoft Teams channel as Adaptive Cards.
 
+<img width="859" height="266" alt="Screenshot 2026-06-04 at 2 15 46 PM" src="https://github.com/user-attachments/assets/91298ed9-b36b-4056-ab94-eb8797083e83" />
+
+
 ## Setup
 
 ```bash
@@ -18,7 +21,7 @@ See [Microsoft's guide to creating incoming webhooks](https://learn.microsoft.co
 
 ## Exposing for LangSmith
 
-Use a tunnel to make your local server reachable:
+Use a tunnel to make your local server reachable for local testing:
 
 ```bash
 ngrok http 8000
